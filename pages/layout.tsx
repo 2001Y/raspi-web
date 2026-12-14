@@ -1,4 +1,4 @@
-import './globals.scss'
+// import './globals.scss'
 
 import SessionProvider from "components/SessionProvider";
 import Clock from "../components/Clock"

@@ -40,7 +40,7 @@ export default function GTask({ accessToken }) {
                 ).then((response) => response.json());
 
                 const data = list.items;
-                data.sort((a: any, b: any) => a.position - b.position);
+                data.sort((a, b) => a.position - b.position);
 
                 // データを状態にセット
                 setData(data);

@@ -3,9 +3,9 @@
 const isProd = process.env.NODE_ENV === 'production'
 
 const nextConfig = {
-  experimental: {
-    appDir: true,
-  },
+  // experimental: {
+  //   appDir: true,
+  // },
   // assetPrefix: isProd ? undefined : "/proxy/3000",
   // basePath: isProd ? undefined : "/proxy/3000",
   // async rewrites() {
